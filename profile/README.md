@@ -5,6 +5,9 @@
 | [Gatekeeper](https://github.com/majorcontext/gatekeeper) | A credential-injecting TLS-intercepting proxy. |
 | [Harness](https://github.com/majorcontext/harness) | A fast, extensible, composable agent harness in Go. |
 | [Bailey](https://github.com/majorcontext/bailey) | Durable, credential-isolated development environments for AI coding agents. |
+| [Dungeon](https://github.com/majorcontext/dungeon) | Sandboxes for untrusted code on Kubernetes. |
+| [Motte](https://github.com/majorcontext/motte) | A version control store and virtual workspaces for coding agents, built on jj. |
+| [Ward](https://github.com/majorcontext/ward) | Forge workflow on top of motte: review, merge queue and CI. |
 
 ### Sponsored by
 
